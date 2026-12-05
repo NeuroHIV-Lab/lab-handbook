@@ -43,8 +43,8 @@ format:
     number-depth: 1
     link-external-newwindow: true
     theme: #bootswatch themes.  For other options check out https://bootswatch.com/
-      light: materia
-      dark: materia
+      light: lumen
+      dark: solar
 
 editor: 
   markdown:

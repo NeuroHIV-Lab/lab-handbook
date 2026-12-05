@@ -1,2 +1,75 @@
-# Presenting and Publishing
+# Sharing Our Work
 
+## Presentations
+
+You will have the opportunity to present research plans or findings to a range of audiences: local or university seminars, lived experience advisory panels, and regional, national, or international conferences. It is important that any presentations involving work carried out in the NeuroHIV Lab are delivered to the highest standard and consistent with other presentations from the lab.
+
+:::callout-important
+### Approvals for abstract submissions to conferences
+It is considered best practice to get approval from all co-authors listed on an abstract before submitting to a national or international conference. Always check with Arish in advance and make sure you have obtained relevant approvals before submitting an abstract. Planning ahead is key - co-authors should be given 2 weeks to provide feedback and approval.
+:::
+
+### Checklist for preparing posters
+1.  Start with the correct template for posters (portrait or landscape) from our [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) under 'Templates'
+2.  Ensure you use the NeuroHIV Lab logo and the Edinburgh INCR logo on all posters at minimum; other logos, including funders and collaborating institutions, should also be included whenever relevant
+3.  Minimise the number of words (a good rule of thumb is a maximum of 500 words total) and use high-resolution images; include your own email and the [lab website](https://neurohivlab.com) on the poster
+4.  Once you have a draft ready, upload it into your subfolder in the [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/)
+5.  Send the poster to Arish for first round of feedback, allowing at least 1 week to receive feedback
+6.  If required (check with Arish), send the revised poster to other co-authors for approval, allowing at least 1 week to receive feedback
+7.  Upload the finalised poster to the SharePoint site
+
+### Checklist for preparing presentations
+1.  Start with the correct template for presentations from our [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) under 'Templates'
+2.  Ensure you use the NeuroHIV Lab logo and the Edinburgh INCR logo on all presentations at minimum; other logos, including funders and collaborating institutions, should also be included whenever relevant
+3.  Minimise the number of words and limit each slide to one key concept or finding to avoid overcrowding
+4.  Once you have a draft ready, upload it into your subfolder in the [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/)
+5.  Schedule a slot in a lab meeting to practice the presentation and get feedback
+6.  Upload the finalised presentation to the SharePoint site
+
+
+
+
+## Publications
+
+Writing up a study for publication is an exciting and rewarding process. It gives you time to truly think about your data, your analytical approach, and the implications of your findings in great detail. It is also a 'marathon, not a sprint' - writing, submitting, revising, and finally publishing is a long process. It is important to follow best practice to ensure that the paper you publish in the end is the best possible version of itself.
+
+:::callout-important
+### Approvals for journal submissions
+Ultimately, the burden of ensuring that the contents of a paper are robust and reliable lie with the first and last author. This will, in most cases, be the lead trainee (e.g. student or RA) on a project and the PI. Arish will therefore work with the first author for each paper to make key decisions, including where to submit, whether to submit a preprint, and whether an article is ready for submission or revision.
+
+All co-authors also need to provide explicit approval for a first submission of a journal article. Depending on the collaborators involved, there may also be external approval processes required.
+:::
+
+### Checklist for preparing a manuscript for submission
+1.  Make sure you have presented the findings at a meeting (internal or external) beforehand so that you are confident in the key messages of the paper
+2.  Start with the correct template for papers from our [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) under 'Templates'; you can write either in Word or in LaTeX (using Overleaf)
+3.  Compile your figures, tables, and supplementary materials first
+4.  Use a reference manager (e.g. Endnote or Zotero) to cite while you write
+5.  Once you have a draft ready, upload it into your subfolder in the [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/)
+6.  Send the draft to Arish for first round of feedback, allowing at least 2 weeks to receive feedback
+7.  Send the revised draft to other co-authors for approval, allowing at least 2 weeks to receive feedback; repeat as necessary until all authors are satisfied with the submission
+8.  Upload the finalised draft to the [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/)
+9.  Discuss with Arish to decide on journal choice and who will serve as corresponding author for the paper; journals should only be selected from those which have a publishing agreement with the University of Edinburgh (check list [here](https://library.ed.ac.uk/research-support/publish-research/open-access/read-and-publish-journals))
+10. Submit to the journal and, if permitted by collaborators' institutions, to a preprint platform (e.g. medRxiv) at the same time
+11. When reviews are received, discuss approach to revisions with Arish
+12. If major revisions are required, send a revised manuscript to all co-authors for approval before re-submitting; if minor revisions are required, send a revised manuscript to Arish only for approval before re-submitting (in both cases, allowing at least 1 week for approval)
+13. Check proofs thoroughly and ensure author names and affiliations are listed correctly before publication
+14. Upload the final, published PDF to the [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/)
+
+:::callout-note
+Arish is unfortunately very used to his name being spelled incorrectly by co-authors and typesetters. Please add this note to any proofs for a journal article:
+
+_Please ensure that the lead author's name is listed in the article and associated metadata as "Arish" (first name) "Mudra Rakshasa-Loots" (surname)_
+:::
+
+
+### Authorship policy
+We follow the IJCME recommendations on Defining the Role of Authors and Contributors, which state that authorship should be based on four criteria:
+1.  Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work;
+2.  Drafting the work or revising it critically for important intellectual content;
+3.  Final approval of the version to be published;
+4.  Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
+
+All those who have been substantially involved in collecting or analysing data for a project - regardless of their role or seniority - should be offered co-authorship. Conversely, individuals who have not made a substantial intellectual contribution to a project should not be added to a paper merely because they are in the same lab, department, institution, or research consortium.
+
+In the biomedical sciences, first authorship typically lies with the lead analyst on the study, and last authorship lies with the senior researcher responsible for the overall project. The first author is responsible for intellectual leadership of a paper and writing the majority of the text; the first author will be agreed upon by consensus before a draft paper is started. In cases where two trainees are providing approximately equal contributions to analysis and writing, both should be listed as co-first authors. For papers coming out of the NeuroHIV Lab, Arish will serve as the senior researcher, except in cases where another senior researcher has provided more direct supervision or technical support (e.g. in PhD supervisory teams). Allocation of first and last authorship is agreed upon separately for each paper, not as a blanket rule.
