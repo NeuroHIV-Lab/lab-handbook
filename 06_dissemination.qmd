@@ -65,6 +65,7 @@ _Please ensure that the lead author's name is listed in the article and associat
 
 ### Authorship policy
 We follow the IJCME recommendations on Defining the Role of Authors and Contributors, which state that authorship should be based on four criteria:
+
 1.  Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work;
 2.  Drafting the work or revising it critically for important intellectual content;
 3.  Final approval of the version to be published;
