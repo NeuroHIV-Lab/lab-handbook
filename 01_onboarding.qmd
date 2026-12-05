@@ -1,42 +1,55 @@
 # Getting Started
 
 ::: callout-important
-## Group Edit
-
-This is most easily edited by someone actively going through the onboarding process (or someone who recently joined the lab group).
-That being said, here are some discussion questions to get you started:
-
--   How long is "onboarding"?
-    When can you say it is over and someone has completed it?
-
--   What do you feel was most difficult when you first joined the lab?
-    What tips would you want to pass along to someone on their first day, first week, etc.
-
--   Who are the people to talk to in your department/college who hold the knowledge a newcomer might need to get settled in?
-    E.g. who does payroll, who can get you a spare monitor and keyboard, who can get you key card access, etc.
-
--   What are good ways to get to know people (personally and professionally) in your lab group/department/school/college?
+## Bookmark these links!
+1.  [Lab website](https://neurohivlab.com)
+2.  [Lab SharePoint for documents](https://uoe.sharepoint.com/sites/NeuroHIVLab)
+3.  [Lab GitHub for code](https://github.com/NeuroHIV-Lab/)
+4.  [INCR SharePoint Hub](https://uoe.sharepoint.com/sites/INCR)
 :::
+
+## Edinburgh students and staff
+
+#### Before you start
+1.  Set up your UoE [MyEd](https://www.myed.ed.ac.uk/myed-progressive/) login; contact [IS Helpline](https://information-services.ed.ac.uk/help-consultancy/it-help) if needed
+2.  Review the [lab website](https://neurohivlab.com)
+
+#### First day
+1.  Meet with Arish
+2.  Complete Usher Building Health & Safety training, building access request form, and induction form
+3.  Get access to the NeuroHIV Lab [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages) and [GitHub](https://github.com/NeuroHIV-Lab/)
+4.  Get familiar with the office space
+
+#### First week
+1.  Complete required training in People & Money (for staff) or through direct [links](https://uoe.sharepoint.com/sites/INCRBuildingsandlabs/SitePages/Training.aspx?OR=EXCEL-WEB.BODY.NT&CT=1791361532650#training-for-university-of-edinburgh-postgraduate-students) (for students)
+2.  Review this Handbook
+3.  Set up recurring supervision meetings with Arish
+4.  Get access to any recurring meetings relevant to your project
+
 
 ::: callout-note
-We expect this checklist to be constantly evolving and encourage you to edit it as *part of onboarding*.
-See [Editing This Book](contributing.qmd).
+We currently meet for a weekly lab meeting at **14:00 on Tuesdays**. All lab members are expected to attend in-person, though a hybrid option is made available for those working outside UoE. This meeting is an opportunity for us to hear informal progress reports from everyone in the lab and help solve any problems together.
 :::
 
-## First day
 
-1.  Find your desk
-2.  Meet your PI
-3.  etc...
 
-## First week
+## Visiting students or staff
+This checklist will be most relevant to those who are registered at other institutions but are joining the NeuroHIV Lab for a short period in-person at Edinburgh.
 
-1.  Set up regular meetings
-2.  Stake out lab space
-3.  etc...
+#### Before you start
+1.  If you need a visa to visit the UK, get a visa invitation letter from Arish
+2.  Review the [lab website](https://neurohivlab.com)
+3.  Register as a Visiting Research (VRes) student with the School of Neurological and Cardiovascular Sciences: contact [futurestudents@ed.ac.uk](mailto:futurestudents@ed.ac.uk) to explain your circumstances and obtain an application form, and submit the completed form to the College of Medicine & Veterinary Medicine at least 4 weeks before your arrival
+4.  Once registered, set up your UoE [MyEd](https://www.myed.ed.ac.uk/myed-progressive/) login
 
-## First semester
+#### First day
+1.  Meet with Arish
+2.  Complete Usher Building Health & Safety training, building access request form, and induction form
+3.  Get access to the NeuroHIV Lab [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages) and [GitHub](https://github.com/NeuroHIV-Lab/)
+4.  Get familiar with the office space
 
-1.  Have a plan
-2.  Present at group meeting
-3.  etc...
+#### First week
+1.  Complete required training in People & Money (for students and staff)
+2.  Review this Handbook
+3.  Set up recurring supervision meetings with Arish
+4.  Get access to any recurring meetings relevant to your project
