@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "NeuroHIV Lab Handbook",
+    "section": "",
+    "text": "Welcome!\nWelcome to the NeuroHIV Lab. In this research group, we aim to understand why people living with HIV are at much higher risk for experiencing mental health conditions than the general population. Work in our lab involves quantitative research methods including psychiatric assessments, digital phenotyping, biomarker measurement, and epidemiological and statistical techniques. Further information about the research objectives of the lab can be found on the website.",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "index.html#our-shared-values",
+    "href": "index.html#our-shared-values",
+    "title": "NeuroHIV Lab Handbook",
+    "section": "Our shared values",
+    "text": "Our shared values\nOur research is driven by principles of equity and inclusion and meaningful involvement of people with relevant lived experience. We work collaboratively with colleagues in many countries, and we commit to producing knowledge that includes, and benefits, people in the Global South.",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "index.html#about-this-handbook",
+    "href": "index.html#about-this-handbook",
+    "title": "NeuroHIV Lab Handbook",
+    "section": "About this Handbook",
+    "text": "About this Handbook\nLab Handbooks are an increasingly important tool to ensure that researchers joining a group can hit the ground running, and to eliminate the ‘hidden curriculum’ or unwritten rules that often dominate research culture. This Handbook includes practical information to help new members of the NeuroHIV Lab to get started, and also defines the research policies and practices to which all lab members (including the PI) agree to abide.\nWe are a newly-established (and growing) lab. This Handbook will continue to be developed as the lab grows, and we will review it together at least every 2 years to make sure that it is up-to-date and continuing to serve its purpose.",
+    "crumbs": [
+      "Welcome!"
+    ]
+  },
+  {
+    "objectID": "01_onboarding.html",
+    "href": "01_onboarding.html",
+    "title": "1  Getting Started",
+    "section": "",
+    "text": "Edinburgh students and staff",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "01_onboarding.html#edinburgh-students-and-staff",
+    "href": "01_onboarding.html#edinburgh-students-and-staff",
+    "title": "1  Getting Started",
+    "section": "",
+    "text": "Before you start\n\nSet up your UoE MyEd login; contact IS Helpline if needed\nReview the lab website\n\n\n\nFirst day\n\nMeet with Arish\nComplete Usher Building Health & Safety training, building access request form, and induction form\nGet access to the NeuroHIV Lab SharePoint site and GitHub\nGet familiar with the office space\n\n\n\nFirst week\n\nComplete required training in People & Money (for staff) or through direct links (for students)\nReview this Handbook\nSet up recurring supervision meetings with Arish\nGet access to any recurring meetings relevant to your project\n\n\n\n\n\n\n\nNote\n\n\n\nWe currently meet for a weekly lab meeting at 14:00 on Tuesdays. All lab members are expected to attend in-person, though a hybrid option is made available for those working outside UoE. This meeting is an opportunity for us to hear informal progress reports from everyone in the lab and help solve any problems together.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "01_onboarding.html#visiting-students-or-staff",
+    "href": "01_onboarding.html#visiting-students-or-staff",
+    "title": "1  Getting Started",
+    "section": "Visiting students or staff",
+    "text": "Visiting students or staff\nThis checklist will be most relevant to those who are registered at other institutions but are joining the NeuroHIV Lab for a short period in-person at Edinburgh.\n\nBefore you start\n\nIf you need a visa to visit the UK, get a visa invitation letter from Arish\nReview the lab website\nRegister as a Visiting Research (VRes) student with the School of Neurological and Cardiovascular Sciences: contact futurestudents@ed.ac.uk to explain your circumstances and obtain an application form, and submit the completed form to the College of Medicine & Veterinary Medicine at least 4 weeks before your arrival\nOnce registered, set up your UoE MyEd login\n\n\n\nFirst day\n\nMeet with Arish\nComplete Usher Building Health & Safety training, building access request form, and induction form\nGet access to the NeuroHIV Lab SharePoint site and GitHub\nGet familiar with the office space\n\n\n\nFirst week\n\nComplete required training in People & Money (for students and staff)\nReview this Handbook\nSet up recurring supervision meetings with Arish\nGet access to any recurring meetings relevant to your project",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "08_offboarding.html",
+    "href": "08_offboarding.html",
+    "title": "8  Leaving the Lab",
+    "section": "",
+    "text": "Important\n\n\n\nThis page will be developed further in time.\n\n\nIf you are leaving the lab, either because you have completed their degree/project or because you are moving on to a new opportunity, we want to make sure that your work is appropriately and safely archived to avoid any loss of time, effort, or data.\n\nChecklist\n\nArchive all your code in private repositories in the Lab GitHub, including a README file explaining the code and data\nArchive all of your research data in Edinburgh DataStore\nArchive all your papers, posters, and presentations (even if in draft form) in the Lab SharePoint\nIf you are leaving an ongoing project, write a short handover document explaining the goals, progress, data structure, and storage for others to continue the research\nLeave non-UoE contact details with Arish so we can stay in touch!",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Leaving the Lab</span>"
+    ]
+  }
+]
