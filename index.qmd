@@ -1,31 +1,13 @@
-<!-- NOTE: do not re-name this file!  It has to be called index.qmd -->
-
 # Welcome! {.unnumbered}
 
-::: callout-note
-Note to lab members: this document is a work in progress and may change. It is your responsibility to be familiar with the content, so you should review these policies regularly.
-:::
+Welcome to the [NeuroHIV Lab](https://neurohivlab.com). In this research group, we aim to understand why people living with HIV are at much higher risk for experiencing mental health conditions than the general population. Work in our lab involves quantitative research methods including psychiatric assessments, digital phenotyping, biomarker measurement, and epidemiological and statistical techniques. Further information about the research objectives of the lab can be found on the [website](https://neurohivlab.com/research/).
 
-Welcome to the NeuroHIV Lab. In this lab, we study ...
+## Our shared values
 
-::: callout-important
-## Edit This Section
+Our research is driven by principles of **equity and inclusion** and meaningful involvement of people with relevant **lived experience**. We work collaboratively with colleagues in many countries, and we commit to producing knowledge that includes, and benefits, people in the Global South.
 
-Many lab group handbooks start with a short description of what the lab works on
-:::
+## About this Handbook
 
-## Lab Philosophy
+Lab Handbooks are an increasingly important tool to ensure that researchers joining a group can hit the ground running, and to eliminate the 'hidden curriculum' or unwritten rules that often dominate research culture. This Handbook includes practical information to help new members of the NeuroHIV Lab to get started, and also defines the research policies and practices to which all lab members (including the PI) agree to abide.
 
-::: callout-important
-## Edit This Section
-
-This is a good place to put any information about overall lab philosophies. For example, thoughts about open science, collaboration, publishing, and the role of science in the world
-:::
-
-## Mentoring Philosophy
-
-::: callout-important
-## Edit This Section
-
-This may also be a good place to outline your mentoring philosophy as a PI. If this gets too long, it could instead go in a section along with mentee expectations
-:::
+We are a newly-established (and growing) lab. This Handbook will continue to be developed as the lab grows, and we will review it together at least every 2 years to make sure that it is up-to-date and continuing to serve its purpose.
