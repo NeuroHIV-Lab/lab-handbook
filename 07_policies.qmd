@@ -1,5 +1,2 @@
----
-title: "08_policies"
-format: html
----
+# Policies
 

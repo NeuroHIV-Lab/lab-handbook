@@ -1,5 +1,2 @@
----
-title: "research-best-practices"
-format: html
----
+# Research Best Practices
 

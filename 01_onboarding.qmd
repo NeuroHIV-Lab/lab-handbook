@@ -1,4 +1,4 @@
-# Onboarding
+# Getting Started
 
 ::: callout-important
 ## Group Edit

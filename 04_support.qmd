@@ -1,5 +1,2 @@
----
-title: "05_support"
-format: html
----
+# Support and Mentorship
 

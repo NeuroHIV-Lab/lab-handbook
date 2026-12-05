@@ -1,5 +1,2 @@
----
-title: "07_dissemination"
-format: html
----
+# Presenting and Publishing
 
