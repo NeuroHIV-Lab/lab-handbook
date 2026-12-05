@@ -6,6 +6,7 @@
 2.  [Lab SharePoint for documents](https://uoe.sharepoint.com/sites/NeuroHIVLab)
 3.  [Lab GitHub for code](https://github.com/NeuroHIV-Lab/)
 4.  [INCR SharePoint Hub](https://uoe.sharepoint.com/sites/INCR)
+5.  [Lab Handbook](https://neurohiv-lab.github.io/lab-handbook/) - this document!
 :::
 
 ## Edinburgh students and staff
