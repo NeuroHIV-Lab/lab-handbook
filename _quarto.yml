@@ -27,15 +27,14 @@ book:
     #  text: "Code of Conduct" # A different title for the TOC than on the page itself
     #- group-expectations.qmd
     - 01_onboarding.qmd
-    - 02_about-us.qmd
-    - 03_expectations.qmd
-    - 04_logistics.qmd
-    - href: 05_support.qmd
+    - 02_expectations.qmd
+    - 03_logistics.qmd
+    - href: 04_support.qmd
       text: "Getting Support"
-    - 06_research-best-practices.qmd
-    - 07_dissemination.qmd
-    - 08_policies.qmd
-    - 09_offboarding.qmd
+    - 05_research-best-practices.qmd
+    - 06_dissemination.qmd
+    - 07_policies.qmd
+    - 08_offboarding.qmd
     #- references.qmd
 
 bibliography: references.bib
