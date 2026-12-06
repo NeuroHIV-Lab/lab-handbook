@@ -45,6 +45,8 @@ format:
     theme: #bootswatch themes.  For other options check out https://bootswatch.com/
       light: lumen
       dark: solar
+    title-block-banner: "#041e42"
+    published-title: "Last Updated"
 
 editor: 
   markdown:

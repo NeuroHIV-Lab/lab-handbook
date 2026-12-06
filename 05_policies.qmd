@@ -1,2 +1,30 @@
 # Policies
 
+### Use of generative AI or large-language models
+
+
+
+### Scientific integrity
+
+
+
+### Authorship
+We follow the IJCME recommendations on [Defining the Role of Authors and Contributors](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html), which state that authorship should be based on four criteria:
+
+1.  Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work;
+2.  Drafting the work or revising it critically for important intellectual content;
+3.  Final approval of the version to be published;
+4.  Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
+
+All those who have been substantially involved in collecting or analysing data for a project - regardless of their role or seniority - should be offered co-authorship. Conversely, individuals who have not made a substantial intellectual contribution to a project should not be added to a paper merely because they are in the same lab, department, institution, or research consortium.
+
+In the biomedical sciences, first authorship typically lies with the lead analyst on the study, and last authorship lies with the senior researcher responsible for the overall project. The first author is responsible for intellectual leadership of a paper and writing the majority of the text; the first author will be agreed upon by consensus before a draft paper is started. In cases where two trainees are providing approximately equal contributions to analysis and writing, both should be listed as co-first authors. For papers coming out of the NeuroHIV Lab, Arish will serve as the senior researcher, except in cases where another senior researcher has provided more direct supervision or technical support (e.g. in PhD supervisory teams). Allocation of first and last authorship is agreed upon separately for each paper, not as a blanket rule within a project.
+
+
+
+### Harassment, discrimination, or bullying
+
+
+
+### Leave and sickness
+
