@@ -10,7 +10,7 @@ Any research data or intellectual property generated using NeuroHIV Lab funding 
 
 ### Checklist
 
-1.  Archive all your code in private repositories in the [Lab GitHub](https://github.com/NeuroHIV-Lab/), including a README file explaining the code and data
+1.  Archive all your code in private repositories in the [Lab GitHub](https://github.com/neurohivlab/), including a README file explaining the code and data
 2.  Archive all of your research data in Edinburgh DataStore
 3.  Archive all your papers, posters, and presentations (even if in draft form) in the [Lab SharePoint](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages)
 4.  If you are leaving an ongoing project, write a short handover document explaining the goals, progress, data structure, and storage for others to continue the research
