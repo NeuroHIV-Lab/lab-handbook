@@ -28,11 +28,11 @@ book:
     - 03_logistics.qmd
     - href: 04_support.qmd
       text: "Getting Support"
-    - href: 05_research-best-practices.qmd
+    - 05_policies.qmd
+    - href: 06_practices.qmd
       text: "Best Practices"
-    - href: 06_dissemination.qmd
+    - href: 07_dissemination.qmd
       text: "Dissemination"
-    - 07_policies.qmd
     - 08_offboarding.qmd
     #- references.qmd
 
