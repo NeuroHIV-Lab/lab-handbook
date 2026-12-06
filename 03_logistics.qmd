@@ -2,16 +2,53 @@
 
 ## Day-to-day operations
 
+### Work patterns
+
+Much of our work involves data collection in countries other than the UK or analysis of existing cohort data, so remote working is a common occurrence. However, always working in different locations and only meeting each other online is not ideal for building a positive research culture and team rapport. We therefore operate on a semi-flexible, hybrid work pattern:
+
+* All lab members are expected to **work from the office on Tuesdays and Wednesdays**. You may choose to work remotely or in the office on other days depending on your own preferences.
+* Exceptions are, of course, made for those who are away from Edinburgh for research or conferences.
+* Meetings scheduled for the lab on Tuesdays and Wednesdays are presumed to be in-person, with a Teams link included for those working away from Edinburgh.
+* We are all grown-ups who care about our work and want to succeed. For this reason, we aim to be flexible about working hours. Arish will not be checking whether you are in the office by 9 AM or if you are leaving before 5 PM, as long as your project and training goals are being adequately met.
+* Since we may all work at slightly different schedules, if you receive emails outside your normal working hours (e.g. over the weekend), you are not expected to respond until you are back at work.
+
+### Location
+
+Our lab is based within the Division of Psychiatry in the Institute for Neuroscience & Cardiovascular Research (INCR) at Edinburgh. Offices for the Division of Psychiatry are located in **Neighbourhood Q** on Floor 3 of the [Usher Building](5 Little France Rd, Edinburgh EH16 4UX). These offices are open-plan, so we have access to desks in one large office space shared by other Psychiatry research groups. The nearest University of Edinburgh library is located in [Chancellors Building](https://maps.app.goo.gl/Z9My9xSMjH1mmeYy8), where you can also access University-managed desktop computers.
+
+#### Meeting rooms
+
+We have access to two dedicated meeting rooms (Q1 and Q2) for Psychiatry within Neighbourhood Q. Meeting rooms and event spaces, shown [here](https://usher.ed.ac.uk/about-us/usher-building/floor-plans), can also be booked in the rest of the Usher Building by contacting the [Usher reception](mailto:Usher.Reception@ed.ac.uk). If rooms are unavailable, we also have access to room bookings in other BioQuarter buildings, including Chancellors and QMRI, as well as rooms in central campus via the University [Room Booker](https://booker.is.ed.ac.uk/) system.
+
+#### Social spaces
+
+Within Usher Building, we have access to a kitchen and social space right outside Neighbourhood Q, as well as the [Usher 1898 Cafe](https://maps.app.goo.gl/s9NjxtiWUM2UYuZf6) open until 15:30 each weekday and two enclosed Winter Gardens on Floor 1 and 2. The [Niche Cafe](https://maps.app.goo.gl/dEARUTabe5AAiKi57) in IRR South is also quickly accessible and open until 15:00 each weekday. There are also several cafes and social spaces in Chancellors Building.
+
+#### Printing and mailing
+
+Printing instructions are available [here](https://information-services.ed.ac.uk/computing/desktop-personal/edprint). The nearest printer for our offices is in **to be updated**.
+
+If you are sending letters for official business, you can do so by using the 'Official UoE Mail' stamp located in all the University mailing rooms (e.g. in Chancellors Building, within the CCBS area) and leaving the letter in the 'outgoing' basket.
+
+#### Receiving deliveries
+
+Letters can be received at the Usher Building. Request the sender to address the letter to you, with the following address: *Neighbourhood Q, Usher Building, 5 Little France Rd, Edinburgh EH16 4UX*
+
+Any goods or deliveries larger than a standard letter should be received by the IRR South Stores. Request the sender to address the post to the following address, or ensure that IRR South Stores is selected as your delivery address in People & Money Procurement: *University of Edinburgh CRM Stores, 4-5 Little France Drive, Edinburgh, EH16 4UU*
+
+:::callout-note
+We expect to also have laboratory bench space in the Queen's Medical Research Institute. Details of lab space will be added here once access has been arranged.
+:::
 
 
-#### Key contacts
+### Key contacts
 
 | Query | Contact |
 |------------------------------------|------------------------------------|
-| Office space or resources | Psychiatry [administrator](mailto:rdenis@ed.ac.uk) |
-| Usher Building spaces | Usher [reception](Usher.Reception@ed.ac.uk) |
+| Desk space or resources | Psychiatry [administrator](mailto:rdenis@ed.ac.uk) |
+| Usher Building spaces | Usher [reception](mailto:Usher.Reception@ed.ac.uk) |
 | PhD student admin | INCR [PGR contact](mailto:INCR.Postgraduate@ed.ac.uk) |
-| Staff admin | INCR [HR](mailto:INCR.HR@ed.ac.uk) or CCBS [Finance](ccbs-finance@ed.ac.uk) |
+| Staff admin | INCR [HR](mailto:INCR.HR@ed.ac.uk) or CCBS [Finance](mailto:ccbs-finance@ed.ac.uk) |
 | Data management | CMVM [Data Manager](mailto:Gabriela.Viera@ed.ac.uk) |
 | Travel | [Key Travel](mailto:edinburgh@keytravel.com) |
 
@@ -50,7 +87,7 @@ We can pay for direct research costs: these include consumables, devices, partic
 We can also pay for conference or training attendance, including travel costs, but it is not currently feasible for us to pay for major international travel for everyone.
 However, lab members are encouraged and supported to apply for additional travel funding to supplement the funds currently available in the lab to allow for attendance at international events.
 
-As a rule of thumb, Arish is very committed to supporting the professional development of lab members and will try as often as possible to say 'yes' to requests for spending our money.
+As a rule of thumb, Arish is very committed to supporting the professional development of lab members and will try as often as possible to say 'yes' to requests for spending our money. Expenses must conform to UoE expenses policy and Procurement policies. See the Procurement SharePoint for full instructions on [how to source goods or services](https://uoe.sharepoint.com/sites/Procurement2/SitePages/How%20to%20Source.aspx) and [how to buy](https://uoe.sharepoint.com/sites/Procurement2/SitePages/How%20to%20Buy.aspx).
 
 ### Finance codes
 
