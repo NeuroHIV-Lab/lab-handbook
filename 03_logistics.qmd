@@ -2,6 +2,8 @@
 
 ## Day-to-day operations
 
+
+
 #### Key contacts
 
 | Query | Contact |
@@ -17,8 +19,8 @@
 
 The NeuroHIV Lab currently holds funding from the following sources:
 
-1.  The Karlsson Játiva Charitable Foundation (KJCF), in the form of Arish's KJCF Quest Fellowship; and
-2.  Matched funding from the Centre for Clinical Brain Sciences at UoE.
+* The Karlsson Játiva Charitable Foundation (KJCF), in the form of Arish's KJCF Quest Fellowship; and
+* Matched funding from the Centre for Clinical Brain Sciences at UoE.
 
 ### Spending money
 
@@ -31,22 +33,15 @@ This means:
 
 The University of Edinburgh [expenses policy](https://uoe.sharepoint.com/sites/PolicyRepository/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FPolicyRepository%2FShared%20Documents%2FExpenses%5FPolicy%2Epdf&parent=%2Fsites%2FPolicyRepository%2FShared%20Documents&p=true&ga=1) applies and must be adhered to in all instances.
 
-### Finance codes
-
-Finance codes for all active grants in the lab are available in the SharePoint site at [this link](https://uoe.sharepoint.com/:w:/r/sites/NeuroHIVLab/Shared%20Documents/Admin/Finance%20Codes.docx?d=w4ff6c3bbfb5b404784a6f0b5578c1ba8&csf=1&web=1&e=rYXhTb).
-
-**Always check with Arish to make sure you're charging expenses to the correct finance codes!** When you request funding for an expense, Arish will let you know which finance codes to use for that specific expense.
-Each of our funding pots have very specific and rigid requirements for eligible costs, so it is imperative that we allocate the funds correctly.
-
-::: callout-important
-## When to seek approval for expenses
+### Seeking approval for expenses
 
 If you are looking to spend funds from any of our grants, please seek written approval from Arish first.
+
 In your email, include a short explanation of what you need, how much it will cost (an itemised breakdown is always appreciated), and how it relates to your project or broader career development goals.
+
 If in doubt about the actual costs, Arish prefers to receive an overestimate (and be pleasantly surprised later by a smaller invoice) than an underestimate (resulting in a later, potentially unwelcome surprise).
 
 For amounts less than £200, you don't need to seek approval, **but** please always let Arish know via email in advance so he can keep track of spending and let you know which finance codes to use.
-:::
 
 ### Allowable expenses
 
@@ -56,3 +51,10 @@ We can also pay for conference or training attendance, including travel costs, b
 However, lab members are encouraged and supported to apply for additional travel funding to supplement the funds currently available in the lab to allow for attendance at international events.
 
 As a rule of thumb, Arish is very committed to supporting the professional development of lab members and will try as often as possible to say 'yes' to requests for spending our money.
+
+### Finance codes
+
+Finance codes for all active grants in the lab are available in the SharePoint site at [this link](https://uoe.sharepoint.com/:w:/r/sites/NeuroHIVLab/Shared%20Documents/Admin/Finance%20Codes.docx?d=w4ff6c3bbfb5b404784a6f0b5578c1ba8&csf=1&web=1&e=rYXhTb).
+
+**Always check with Arish to make sure you're charging expenses to the correct finance codes!** When you request funding for an expense, Arish will let you know which finance codes to use for that specific expense.
+Each of our funding pots have very specific and rigid requirements for eligible costs, so it is imperative that we allocate the funds correctly.
