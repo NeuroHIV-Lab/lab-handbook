@@ -46,7 +46,10 @@ format:
       light: lumen
       dark: solar
     title-block-banner: "#041e42"
+    title-block-banner-color: "white"
     published-title: "Last Updated"
+    
+css: style.css
 
 editor: 
   markdown:
