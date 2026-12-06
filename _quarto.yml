@@ -9,7 +9,7 @@ execute:
 book:
   title: "NeuroHIV Lab Handbook"
   search: true
-  repo-url: https://github.com/NeuroHIV-Lab/lab-handbook
+  repo-url: https://github.com/neurohivlab/lab-handbook
   repo-actions: [edit, issue]
   repo-link-target: "_blank" #makes issue and edit links open in a new window/tab 
   page-footer: 
